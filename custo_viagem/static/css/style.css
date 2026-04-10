@@ -1,0 +1,71 @@
+:root {
+    --roxo-primario:    #000000;
+    --roxo-escuro:      #000000;
+    --roxo-claro:       #35491b;
+    --roxo-muito-claro: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--roxo-escuro) !important;
+    box-shadow: 0 2px 8px rgba(75, 45, 135, 0.4);
+}
+.navbar-brand, .nav-link {
+    color: #ca1717 !important;
+}
+.nav-link:hover, .nav-link.active {
+    color: var(--roxo-muito-claro) !important;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: var(--roxo-primario);
+    border-color: var(--roxo-primario);
+    color: #d61717;
+}
+.btn-primary:hover {
+    background-color: var(--roxo-escuro);
+    border-color: var(--roxo-escuro);
+}
+.btn-outline-primary {
+    border-color: var(--roxo-primario);
+    color: var(--roxo-primario);
+}
+.btn-outline-primary:hover {
+    background-color: var(--roxo-primario);
+    color: #dd1515;
+}
+
+/* Badges e alertas */
+.bg-primary { background-color: var(--roxo-primario) !important; }
+.alert-primary {
+    background-color: var(--roxo-muito-claro);
+    border-color: var(--roxo-claro);
+    color: var(--roxo-escuro);
+}
+.badge.bg-primary { background-color: var(--roxo-primario) !important; }
+
+/* Cabeçalho de tabela */
+.table-primary {
+    background-color: var(--roxo-primario) !important;
+    color: #881212;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--roxo-escuro);
+    color: #ffffff;
+    padding: 1.25rem 0;
+    margin-top: 8.8rem;
+    text-align: center;
+    font-size: 0.875rem;
+}
+
+/* Efeito hover nos cards */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(63, 37, 110, 0.18);
+}

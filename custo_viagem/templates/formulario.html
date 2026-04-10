@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Novo Cálculo — Sistema de Custo de Viagem{% endblock %}
+
+{% block conteudo %}
+
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <strong>Novo Cálculo de Custo de Viagem</strong>
+            </div>
+            <div class="card-body">
+                <form action="{{ url_for('calcular') }}" method="post">
+
+                    <div class="mb-3">
+                        <label for="distancia" class="form-label">Distância total da viagem (em km)</label>
+                        <input type="text" class="form-control" id="distancia" name="distancia" required minlength="2"
+                            placeholder="Ex: 100 KM">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="consumo" class="form-label">Consumo médio do veículo</label>
+                        <input type="number" class="form-control" id="consumo" name="consumo" required step="0.1"
+                            min="1" max="500" placeholder="Ex: 70.5">
+                        <div class="form-text">Informe o consumo em km/l</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="preco" class="form-label">Preço do litro do combustível</label>
+                        <input type="number" class="form-control" id="preco" name="preco" required step="0.01" min="0.5"
+                            max="3.0" placeholder="Ex: 1.75">
+                        <div class="form-text">Informe o preço em R$ (ex: 1,75)</div>
+                    </div>
+
+                    <div class="d-flex gap-2 mt-3">
+                        <button type="submit" class="btn btn-primary">💾 Calcular e Salvar</button>
+                        <button type="reset" class="btn btn-outline-secondary">🔄 Limpar</button>
+                        <a href="{{ url_for('resultados') }}" class="btn btn-outline-danger">✖ Voltar</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

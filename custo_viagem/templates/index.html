@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Início — Sistema de Custo de Viagem{% endblock %}
+
+{% block conteudo %}
+
+<!-- Hero / Jumbotron -->
+<div class="p-5 mb-4 bg-light rounded-3">
+    <a href="{{ url_for('calcular') }}" class="btn btn-primary btn-lg">Calcular meu custo de viagem</a>
+</div>
+
+
+<!-- Tabela de classificação da OMS -->
+<h2 class="mb-3">Tabela de Classificação de Gasto</h2>
+<div class="table-responsive mb-4">
+    <table class="table table-bordered table-hover">
+        <thead class="table-primary">
+            <tr>
+                <th>IMC</th>
+                <th>Classificação</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Consumo abaixo de 8 km/l</td>
+                <td>Beberrão</td>
+            </tr>
+            <tr>
+                <td>Consumo até 15 km/l</td>
+                <td>Padrão</td>
+            </tr>
+            <tr>
+                <td>consumo até 18 km/l</td>
+                <td>Econômico</td>
+            </tr>
+            <tr>
+                <td>consumo acima de 18 km/l</td>
+                <td>Super Econômico</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Cards informativos -->
+<div class="row g-4 mb-4">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Por que monitorar?</h5>
+                <p class="card-text">
+                    Monitorar regularmente ajuda a identificar riscos relacionados ao motor do veículo,
+                    inibi risco de emergencia, reforça a segurança no transporte, mantem o veículo em estado 
+                    funcional de uso evitando gastos descenessários trazendo tranquilidade durante o percurso
+                    de viagem!
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
